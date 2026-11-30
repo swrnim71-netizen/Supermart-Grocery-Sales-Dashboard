@@ -78,18 +78,23 @@ Visualizations
 7. High Sales but Low Profit by Product
 Dashboard Screenshot
 <img width="1166" height="737" alt="Supemart Greceory Sales Dashboard" src="https://github.com/user-attachments/assets/d6fb24b0-d34b-43f8-8342-f0fc5ae2f57f" />
+
 6. Key Findings
+
 Based on the dashboard:
 1. Sales Performance: Total sales reached approximately 15 million.
 2. Profit Performance: The business generated approximately 3.75 million in total profit.
 3. Order Performance: The dashboard recorded approximately 10,000 orders.
 4. Discount Analysis: The average discount was 22.68%, highlighting the importance of monitoring discount strategies.
 5. Sales Trend: Sales showed an overall upward trend between 2015 and 2018.
+
 7. Recommendations
+
 1. Improve Profitability: Review discount strategies to understand their impact on profit margins and avoid unnecessary discounts.
 2. Focus on Profitable Categories: Prioritise categories and regions that contribute strongly to business profitability.
 3. Monitor Low-Profit Products: Review products generating high sales but comparatively low profit and identify ways to improve their profitability.
 8. How to Use the Dashboard
+
 - Open the Power BI dashboard file.
 - Review the KPI cards to understand overall business performance.
 - Explore the sales trend over time.
@@ -97,11 +102,14 @@ Based on the dashboard:
 - Analyse the relationship between discounts and profit.
 - Examine subcategory and product performance.
 - Use available filters and slicers to explore the data.
+
 9. Limitations
+
 - The analysis is based on the available historical dataset.
 - External market conditions and competitor information are not included.
 - Customer behaviour beyond the available dataset is not analysed.
 - Separate cancellation and return performance is not presented in the current dashboard.
+
 10. Tools Used
 - Microsoft Power BI: Dashboard development and data visualization.
 - Microsoft Excel: Dataset storage and initial data review.
